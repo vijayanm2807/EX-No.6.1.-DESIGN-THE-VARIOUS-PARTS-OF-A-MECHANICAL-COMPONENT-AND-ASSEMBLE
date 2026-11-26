@@ -63,7 +63,8 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
 ## OUTPUT:
-<img width="2442" height="1728" alt="p6 1" src="https://github.com/user-attachments/assets/55032ca6-5a3e-4440-b825-02e1903e3aff" />
+<img width="929" height="672" alt="{E3A77D0A-0B27-48A4-A300-0DAEB792DB73}" src="https://github.com/user-attachments/assets/1bf7551b-ec54-4048-8d97-1a520f63de2d" />
+
 
 
 
